@@ -13,6 +13,10 @@ public class VendingMachine {
         display = new Display();
     }
 
+    public void caricaVano(int posizione, Prodotto prodotto, int quantita) {
+        vani[posizione] = new Vano(prodotto, quantita);
+    }
+
     public Vano[] getVani() {
         return vani;
     }

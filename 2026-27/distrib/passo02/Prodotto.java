@@ -20,12 +20,4 @@ public class Prodotto {
     public double getPrezzo() {
         return prezzo;
     }
-
-    public String getCodice() {
-        return codice;
-    }
-
-    public String getNome() {
-        return nome;
-    }
 }
